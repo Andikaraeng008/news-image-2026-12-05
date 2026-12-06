@@ -1,8 +1,8 @@
 # THE WORLD TODAY — 5 December 2026
 
-[![Bounty](https://img.shields.io/badge/bounty-news--image--20261205-blue)](https://make.fun/bounty/news-image-20261205)
-[![Stories](https://img.shields.io/badge/stories-37-brightgreen)](https://make.fun/bounty/news-image-20261205)
-[![Image](https://img.shields.io/badge/image-1024x1024-orange)](https://make.fun/bounty/news-image-20261205)
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/Andikaraeng008/news-image-2026-12-05/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![Reward](https://make.fun/badge/news-image-20261205/Andikaraeng008/news-image-2026-12-05/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 Sum up Saturday 5 December 2026's world news in one image.
 
@@ -22,7 +22,7 @@ writes identical bytes.
 
 ## Image
 
-`entry.png` — 1024×1024 RGB PNG, 957,751 bytes (≤ 1 MiB), rendered with the
+`entry.png` — 1024×1024 RGB PNG, 996,925 bytes (≤ 1 MiB), rendered with the
 winner formula of the 3–4 December editions: masthead, numbers strip, three
 large hero panels, ten numbered cards, map, ALSO ON list, DATE CHECK,
 badges, WHY IT MATTERS lines and a UTC timeline. Determinism verified:
